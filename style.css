@@ -1,0 +1,75 @@
+/* 3D Pressed Input UI offered by https://uionline.live/ */
+body {
+    margin: 0;
+    height: 100vh;
+    background: #f0f0f3;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.pressed-form {
+    background: #e0e0e5;
+    padding: 2rem 3rem;
+    border-radius: 20px;
+    box-shadow:
+        8px 8px 15px #bebec2,
+        -8px -8px 15px #ffffff;
+    width: 320px;
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+label {
+    display: flex;
+    flex-direction: column;
+    font-weight: 600;
+    color: #555;
+    font-size: 1rem;
+}
+
+input {
+    margin-top: 0.5rem;
+    padding: 0.75rem 1rem;
+    font-size: 1rem;
+    border-radius: 12px;
+    border: none;
+    background: #f0f0f3;
+    box-shadow:
+        8px 8px 15px #bebec2,
+        -8px -8px 15px #ffffff;
+    transition:
+        box-shadow 0.3s ease,
+        transform 0.15s ease;
+    outline-offset: 4px;
+    outline-color: #4a90e2;
+}
+
+input:focus {
+    box-shadow:
+        inset 4px 4px 6px #bebec2,
+        inset -4px -4px 6px #ffffff;
+    transform: translateY(2px);
+    outline: 2px solid #4a90e2;
+}
+
+button {
+    padding: 1rem;
+    border: none;
+    border-radius: 15px;
+    background: #4a90e2;
+    color: white;
+    font-weight: 700;
+    font-size: 1.1rem;
+    cursor: pointer;
+    box-shadow:
+        4px 4px 8px #3a6fc1,
+        -4px -4px 8px #5ea4f8;
+    transition: background-color 0.3s ease;
+}
+
+button:hover {
+    background-color: #3a6fc1;
+}
